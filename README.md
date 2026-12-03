@@ -47,9 +47,13 @@ The game continues for **10 rounds**, with roles shuffled in every round. At the
 | Role      | Knight guesses correctly | Knight guesses incorrectly |
 
 | King      | 100                      | 100 
+
 | Prince    | 80                       | 80 
+
 | Knight    | 90                       | 0 
+
 | Thief     | 0                        | 90 
+
 | **Total** | **270**                  | **270** 
 
 The scoring system ensures that every round distributes exactly **270 points** among the four players.
@@ -71,12 +75,19 @@ The application consists of the following main screens:
 | Technology                | Purpose |
 
 | Kotlin                    | Primary programming language |
+
 | Android Studio            | Development environment |
+
 | Jetpack Compose           | Declarative UI development |
+
 | Material 3                | UI components and styling |
+
 | Navigation Compose        | Screen navigation |
+
 | Kotlin Coroutines         | Asynchronous operations and animation behavior |
+
 | Gradle Kotlin DSL         | Build configuration |
+
 | Git & GitHub              | Version control and collaboration |
 
 ##  Architecture
@@ -113,32 +124,6 @@ The game uses in-memory Kotlin data models to manage players, roles, rounds, and
 
 5. Click **Run ▶** in Android Studio to build and launch the application.
 
-## Project Structure
-
-The application is organized around the following logical components:
-
-
-Catch-Me-If-You-Can/
-│
-├── app/
-│   └── src/
-│       └── main/
-│           ├── java/
-│           │   └── .../
-│           │       ├── screens/
-│           │       ├── models/
-│           │       ├── navigation/
-│           │       └── game/
-│           │
-│           ├── res/
-│           │   └── drawable/
-│           │
-│           └── AndroidManifest.xml
-│
-├── build.gradle.kts
-├── settings.gradle.kts
-└── README.md
-
 
 ##  Current Limitations
 
@@ -172,6 +157,7 @@ Developed as part of **CSE 2100 – Software Development Project I** at the **Ra
 | Contributor        | Roll    | Responsibilities |
 
 | Md. Ashik E Elahee | 2403009 | Gameplay, role assignment, game state, guessing, scoring, and integration 
+
 | Md. Samiul Islam   | 2403148 | Home screen, UI assets, visual design, Rules and Settings screens 
 
 **Supervisor:** MD. Fahim Faisal  
