@@ -66,7 +66,7 @@ The application consists of the following main screens:
 6. **Score Screen** – View round scores and cumulative totals.
 7. **Final Results** – View the final standings after ten rounds.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Technology                | Purpose |
 
